@@ -1,8 +1,6 @@
-## List of Circle based projects
-
 This list is intended to provide an overview about existing projects, which are based on the Circle C++ bare metal environment for the Raspberry Pi. You are invited to add your own project here at the end of the respective list. Please provide the name of your project with a link to the project website and a short description in the given format. Thanks!
 
-### Libraries
+## Libraries
 
 | Project | Description |
 | --- | --- |
@@ -10,7 +8,7 @@ This list is intended to provide an overview about existing projects, which are 
 | [u8g2_circle](https://github.com/konistehrad/u8g2_circle) | u8g2 bindings for Circle, U8glib is a library for monochrome displays |
 | [libgraphics](https://github.com/rsta2/libgraphics) | Accelerated graphics support library for Circle |
 
-### Applications
+## Applications
 
 | Project | Description |
 | --- | --- |

@@ -1,0 +1,20 @@
+## List of Circle based projects
+
+This list is intended to provide an overview about existing projects, which are based on the Circle C++ bare metal environment for the Raspberry Pi. You are invited to add your own project here at the end of the respective list. Please provide the name of your project with a link to the project website and a short description in the given format. Thanks!
+
+### Libraries
+
+| Project | Description |
+| --- | --- |
+| [circle-stdlib](https://github.com/smuehlst/circle-stdlib) | Standard C and C++ Library Support for Circle |
+| [u8g2_circle](https://github.com/konistehrad/u8g2_circle) | u8g2 bindings for Circle, U8glib is a library for monochrome displays |
+| [libgraphics](https://github.com/rsta2/libgraphics) | Accelerated graphics support library for Circle |
+
+### Applications
+
+| Project | Description |
+| --- | --- |
+| [mt32-pi](https://github.com/dwhinham/mt32-pi) | A baremetal kernel that turns your Raspberry Pi 3 or later into a Roland MT-32 emulator based on Circle and Munt |
+| [CPMemu](https://github.com/rsta2/cpmemu) | A CP/M emulator, bare metal for Raspberry Pi |
+| [MiniSynth Pi](https://github.com/rsta2/minisynth) | A virtual analog synthesizer for Raspberry Pi |
+| [TinyScope Pi](https://github.com/rsta2/circle/tree/master/addon/ugui/sample) | A digital oscilloscope sample for the Raspberry Pi |

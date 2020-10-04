@@ -1,0 +1,7 @@
+## Welcome to the Circle wiki
+
+The Circle wiki is intended to be used for sharing additional information related to the Circle bare metal project.
+
+### [List of Circle based projects](List-of-Circle-based-projects)
+
+You are invited to add your own project, which is based on the Circle C++ bare metal environment for the Raspberry Pi, to this list.

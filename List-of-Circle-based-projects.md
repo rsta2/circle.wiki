@@ -4,7 +4,7 @@ This list is intended to provide an overview about existing projects, which are 
 
 | Project | Description |
 | --- | --- |
-| [circle-stdlib](https://github.com/smuehlst/circle-stdlib) | Standard C and C++ Library Support for Circle |
+| [circle-stdlib](https://github.com/smuehlst/circle-stdlib) | Standard C and C++ Library Support for Circle, includes Transport Layer Security (TLS) support using Mbed TLS |
 | [u8g2_circle](https://github.com/konistehrad/u8g2_circle) | u8g2 bindings for Circle, U8glib is a library for monochrome displays |
 | [libgraphics](https://github.com/rsta2/libgraphics) | Accelerated graphics support library for Circle |
 

@@ -16,3 +16,4 @@ This list is intended to provide an overview about existing projects, which are 
 | [CPMemu](https://github.com/rsta2/cpmemu) | A CP/M emulator, bare metal for Raspberry Pi |
 | [MiniSynth Pi](https://github.com/rsta2/minisynth) | A virtual analog synthesizer for Raspberry Pi |
 | [TinyScope Pi](https://github.com/rsta2/circle/tree/master/addon/ugui/sample) | A digital oscilloscope sample for the Raspberry Pi |
+| [Sidekick64](https://github.com/frntc/Sidekick64) | A Versatile Software-Defined Cartridge for the C64, C128, C16, plus/4 |

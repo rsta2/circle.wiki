@@ -6,6 +6,7 @@ It is known, that the following devices do not work or not work without issues w
 
 | Device | Known issue(s) | Link |
 | --- | --- | --- |
+| Apple Aluminum Mini Keyboard (ISO) | Requires the setting "usbignore=int3-0-0" in cmdline.txt to work | [Issue minisynth#18](https://github.com/rsta2/minisynth/issues/18) |
 | Cherry G84-4100 USB Keyboard | Reports "Transaction failed" error, when directly connected (without USB hub) to Raspberry Pi Zero and does not work | [Issue #255](https://github.com/rsta2/circle/issues/255) |
 | Kiwitata gamepad | sample/27-usbgamepad crashes on Raspberry Pi Zero | [Issue #115](https://github.com/rsta2/circle/issues/115) |
 | Logitech G403 Gaming Mouse | Continuously reports "Transaction failed" errors on Raspberry Pi Zero W | [Issue #149](https://github.com/rsta2/circle/issues/149) |

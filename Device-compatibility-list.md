@@ -1,3 +1,18 @@
+## Compatible devices
+
+The following devices have been tested successfully with Circle.
+
+### USB audio streaming devices
+
+| Device | Configuration |
+| --- | --- |
+| ASUS XONAR U5 | `soundopt=24` in *cmdline.txt* (optional) |
+| C-Media PD552 | none |
+| RME Babyface Pro | `soundopt=24` in *cmdline.txt* |
+| TASCAM Model 12 | `soundopt=24` in *cmdline.txt* |
+| Unitek Y-247A | none |
+| ZOOM R8 | `soundopt=24` in *cmdline.txt* |
+
 ## Not compatible devices
 
 It is known, that the following devices do not work or not work without issues with Circle.

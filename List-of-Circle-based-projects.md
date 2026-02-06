@@ -8,6 +8,7 @@ This list is intended to provide an overview about existing projects, which are 
 | [u8g2_circle](https://github.com/konistehrad/u8g2_circle) | u8g2 bindings for Circle, U8glib is a library for monochrome displays |
 | [libgraphics](https://github.com/rsta2/libgraphics) | Accelerated graphics support library for Circle |
 | [libcamera](https://github.com/rsta2/libcamera) | Camera support for Circle |
+| [CANlib-MCP2515-for-Circle](https://github.com/NSD76/CANlib-MCP2515-for-Circle) | CAN library for MCP2515 device, to be used with Circle library for Raspberry Pi |
 
 ## Applications
 
